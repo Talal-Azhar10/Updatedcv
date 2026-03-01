@@ -1,0 +1,76 @@
+/* Modern Professional CV */
+
+body {
+    background-color: #eef1f5;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.cv-box {
+    background-color: #ffffff;
+    padding: 50px;
+    margin-top: 60px;
+    margin-bottom: 60px;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+/* Header Styling */
+.cv-header {
+    background-color: #1f2937;
+    color: white;
+    padding: 25px;
+    border-radius: 8px;
+    margin-bottom: 30px;
+}
+
+.cv-header h1 {
+    margin: 0;
+    font-weight: bold;
+}
+
+.cv-header p {
+    margin: 5px 0 0 0;
+    font-size: 14px;
+}
+
+/* Section Titles */
+h2 {
+    margin-top: 35px;
+    font-size: 20px;
+    font-weight: 600;
+    color: #1f2937;
+    border-left: 5px solid #1f2937;
+    padding-left: 10px;
+}
+
+/* Cards */
+.card {
+    border: none;
+    border-radius: 8px;
+    background-color: #f8f9fa;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.05);
+}
+
+.card h3 {
+    font-size: 16px;
+}
+
+/* Skills Badge Style */
+.skill-badge {
+    display: inline-block;
+    background-color: #1f2937;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    margin: 5px 5px 5px 0;
+}
+
+/* List spacing */
+ul li {
+    margin-bottom: 6px;
+}
+
+.section-spacing {
+    margin-bottom: 25px;
+}
